@@ -1,0 +1,281 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* the intro page with the pink backround and the animation until log in / register page */
+
+.the-main-page-div {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    z-index: 9999;
+    animation: fadeUp 1.8s ease-in-out forwards;
+    background-color: #F8036C;
+}
+
+.logo-intro-center {
+   width: 100%;
+   height: 100%;
+   display: flex;
+   align-content: center;
+   justify-content: center;
+   align-items: center;
+}
+
+.logo-itself {
+    width: 70px;
+    height: 65px;
+    opacity: 0;
+    animation: logoFlash 1.2s ease-in-out forwards;
+}
+
+
+.main-page-thelog-in-screen-start {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: showPage 1s ease-out 1.4s forwards;
+}
+
+
+
+
+
+
+/* LOGON välähdysanimaatio */
+@keyframes logoFlash {
+    0% { opacity: 0; transform: scale(0.9); }
+    40% { opacity: 1; transform: scale(1.05); }
+    70% { opacity: 1; transform: scale(1); }
+    100% { opacity: 0; }
+}
+
+/* Koko ruudun liuku pois */
+@keyframes fadeUp {
+    0% { transform: translateY(0); }
+    80% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-100%); opacity: 0; visibility: hidden; }
+}
+
+/* Pääsivun esiin nousu */
+@keyframes showPage {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+/* the log in page css, includes the pink logo and the carousell text */
+
+
+.div-the-logo-in-the-log-in-page {
+    width: 100%;
+    height: 26vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.the-logo-in-the-log-in-page {
+    width: 58px;
+    height: 53px;
+}
+
+@keyframes slide {
+    from {
+        transform: translateX(0);
+    }
+
+    to  {
+        transform: translateX(-100%);
+    }
+    
+}
+
+
+@keyframes slide2 {
+    from {
+        transform: translateX(-100%);
+    }
+
+    to  {
+        transform: translateX(0%);
+    }
+}
+
+
+
+
+.div-welcome-chooche-how-to-text {
+    animation: 20s slide infinite linear;
+    display: inline-block;
+    margin: 0;
+    height: 5px;
+    margin-top: -12px;
+}
+
+.h1-carouselll-log-in {
+    overflow: hidden;
+    white-space: nowrap;
+    margin: 0;
+}
+
+.welcome-chooche-how-to-text {
+    font-family: inter, Arial, Helvetica, sans-serif;
+    font-size: 55px;
+    letter-spacing: -2px;
+    font-weight: 800;
+    margin: 0;
+}
+
+
+
+.div-welcome-chooche-how-to-text2 {
+    animation: 60s slide infinite linear;
+    display: inline-block;
+    margin: 0;
+    height: 5px;
+    margin-top: -12px;
+}
+
+.div-welcome-chooche-how-to-text3 {
+    animation: 40s slide2 infinite linear;
+    display: inline-block;
+    margin: 0;
+    height: 5px;
+    margin-top: -12px;
+}
+
+
+
+/* skip text and the link to the app straight */
+
+
+
+.skip-login-link-main-div {
+    height: 80px;
+    width: 100%;
+    display: flex;
+    flex-direction: column; /* allekkain */
+    justify-content: center; /* pystysuora keskitys */
+    align-items: center; /* vaakasuora keskitys */
+}
+
+
+.div-the-skip-word {
+  margin-bottom: 0.9vh;
+}
+
+
+.the-skip-word {
+    font-family: inter, Arial, Helvetica, sans-serif;
+    letter-spacing: -0.5px;
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+.div-the-commit-text {
+    font-family: inter, Arial, Helvetica, sans-serif;
+    letter-spacing: -0.5px;
+    font-weight: 500;
+    font-size: 10px;
+    color: rgba(0, 0, 0, 0.500);
+}
+
+
+
+
+
+/* the buttons section in the log in or register  */
+
+
+
+.new-here-text {
+    font-family: inter, Arial, Helvetica, sans-serif;
+    font-size: 500;
+    letter-spacing: -0.8px;
+    color: rgba(0, 0, 0, 0.500);
+    font-size: 10px;
+}
+
+
+.image-number-1 {
+    height: 8px;
+    margin: 0;
+}
+
+
+.div-the-text-about-button-number {
+    width: 100%;
+    justify-content: center;
+    display: flex;
+}
+
+.div-p-img-log-in {
+    justify-content: space-between;
+    display: flex;
+    width: 80%;
+    align-items: center;
+}
+
+
+/* the button css unooo */
+
+.button-uno {
+    background: none;
+    border-radius: 23px;
+    border: solid black;
+    padding-top: 3.5vh;
+    padding-bottom: 3.5vh;
+    font-family: inter, Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.6px;
+    font-size: 14px;
+    width: 91%;
+}
+
+
+.button-uno-div {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+
+
+
+.the-whole-button-and-number-jne {
+    margin-bottom: 3vh;
+}
+
+.buttons-log-in-or-register-main-div {
+    margin-top: 5vh;
+}
+
+
+
+
+
+/* the last text in the page at the bottom css */
+
+.last-text-in-page {
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: -0.7px;
+    font-family: inter, Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.the-last-text-in-page {
+    width: 100%;
+    justify-content: center;
+    display: flex;
+    margin-top: 6vh;
+    margin-bottom: 6vh;
+}
